@@ -11,13 +11,16 @@ import RohitImg from '../img/Rohit.jpeg';
 import PraksanaImg from '../img/Praksana.jpeg';
 import RickyImg from '../img/Ricky.png';
 import VigneshwaranImg from '../img/VIGNESHWARAN.jpeg';
+import HareeshwarImg from '../img/HAREESHWAR.jpeg';
+import SakthimuruganImg from '../img/SAKTHIMURUGAN.jpeg';
+import AswinMImg from '../img/ASWIN.jpeg';
 
 /* ─── Font & Global Styles ─── */
 const FontInjector = () => {
   useEffect(() => {
     const link = document.createElement('link');
     link.rel = 'stylesheet';
-    link.href = 'https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=IBM+Plex+Mono:wght@300;400;500;600;700&display=swap';
+    // link.href = 'https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=IBM+Plex+Mono:wght@300;400;500;600;700&display=swap';
     document.head.appendChild(link);
     const style = document.createElement('style');
     style.textContent = `
@@ -376,16 +379,68 @@ const VOLUNTEERS = [
     socials: { linkedin: 'https://www.linkedin.com/in/codewithvignesh', github: '#' }
   },
   {
-    id: 'V003',
-    name: 'Volunteer Name',
-    handle: '@handle',
-    role: 'UI Designer',
-    division: 'Creative Ops',
-    img: 'https://picsum.photos/400/400?grayscale&random=93',
-    tags: ['FIGMA', 'DESIGN', 'BRANDING'],
-    bio: 'Designing visual assets and enhancing the operative interface experience.',
-    socials: { github: '#', linkedin: '#' }
-  }
+  id: 'V003',
+  name: 'Hareeshwar N K',
+  handle: '@hareeshwar_nk',
+  role: 'Secure Backend Developer',
+  division: 'Web Application Security',
+  clearance: 'GAMMA',
+  status: 'ACTIVE',
+  img: HareeshwarImg,
+  imgAlign: '50% 20%',
+  bio: 'Diploma Computer Engineering student passionate about Cybersecurity and Game Development. Experienced with multiple programming languages including C, Java, PHP, JavaScript, Python, and MySQL. Holds certifications from Google, HackerRank, GUVI, and NPTEL. Actively exploring ethical hacking and modern security practices.',
+  skills: [
+    { name: 'Backend Development', level: 88 },
+    { name: 'Web Security', level: 82 },
+    { name: 'Penetration Testing', level: 78 },
+    { name: 'Database Systems', level: 80 }
+  ],
+  stats: { ctfs: '4+', findings: '2', tools: '6', years: '1+' },
+  tags: ['PHP', 'MYSQL', 'WEB SECURITY', 'VAPT'],
+  socials: { linkedin: 'https://www.linkedin.com/in/hareeshwar-n-k', github: '#' }
+},
+{
+  id: 'V004',
+  name: 'Sakthimurugan S',
+  handle: '@sakthi_dev',
+  role: 'Full Stack Developer',
+  division: 'AI & Cybersecurity',
+  clearance: 'GAMMA',
+  status: 'ACTIVE',
+  img: SakthimuruganImg,
+  imgAlign: '50% 15%',
+  bio: 'Cybersecurity enthusiast and developer focused on building secure applications using Python, machine learning, and modern web technologies. Passionate about solving security challenges and developing tools that strengthen systems against evolving threats.',
+  skills: [
+    { name: 'Full Stack Development', level: 90 },
+    { name: 'Machine Learning', level: 84 },
+    { name: 'Cybersecurity Research', level: 82 },
+    { name: 'Security Tools', level: 78 }
+  ],
+  stats: { ctfs: '6+', findings: '3', tools: '10', years: '2+' },
+  tags: ['PYTHON', 'ML', 'CYBERSEC', 'FULLSTACK'],
+  socials: { linkedin: 'https://www.linkedin.com/in/sakthimurugan-s/', github: '#' }
+},
+{
+  id: 'V005',
+  name: 'Aswin M',
+  handle: '@aswin_dev',
+  role: 'Website & AI Developer',
+  division: 'AI & Web Security',
+  clearance: 'GAMMA',
+  status: 'ACTIVE',
+  img: AswinMImg,
+  imgAlign: '50% 20%',
+  bio: 'MCA student passionate about cybersecurity, network security, and web development. Actively learning ethical hacking and building AI-powered web applications while working towards strengthening digital security systems.',
+  skills: [
+    { name: 'Web Development', level: 85 },
+    { name: 'AI Development', level: 80 },
+    { name: 'Cybersecurity', level: 76 },
+    { name: 'Network Security', level: 74 }
+  ],
+  stats: { ctfs: '3+', findings: '1', tools: '6', years: '1+' },
+  tags: ['AI', 'WEB DEV', 'CYBERSEC', 'NETWORKING'],
+  socials: { linkedin: 'https://www.linkedin.com/in/aswinmuralik', github: '#' }
+},
 ];
 
 const clearanceColor = c => ({ ALPHA: '#4ade80', BETA: '#60a5fa', GAMMA: '#facc15' }[c] || '#fff');
@@ -454,6 +509,7 @@ const MemberModal = ({ member, onClose }) => {
             <div style={{ borderRight: '1px solid rgba(255,255,255,0.05)' }}>
               <div style={{ position: 'relative', height: 'clamp(220px,40vw,320px)', overflow: 'hidden', background: '#000' }}>
                 <img 
+                loading="lazy"
                   src={member.img} 
                   alt={member.name} 
                   style={{ 
@@ -770,6 +826,7 @@ background: 'transparent',
               {/* Photo */}
               <div style={{ height: '260px', overflow: 'hidden', position: 'relative', background: '#000' }}>
                 <img 
+                loading="lazy"
                   src={member.img} 
                   alt={member.name} 
                   style={{ 
@@ -875,7 +932,7 @@ const VolunteersSection = ({ onSelect }) => (
           </h2>
         </div>
         <div style={{ height: '1px', flexGrow: 1,justifyContent: 'flex-start', background: 'linear-gradient(90deg, transparent, rgba(74,222,128,0.1), transparent)', margin: '0 40px' }} />
-        <div style={{ color: 'rgba(255,255,255,0.15)', fontSize: '10px', letterSpacing: '0.2em', fontFamily: "'Share Tech Mono', monospace" }}>[ 01_ACTIVE_NODE ]</div>
+        <div style={{ color: 'rgba(255,255,255,0.15)', fontSize: '10px', letterSpacing: '0.2em', fontFamily: "'Share Tech Mono', monospace" }}>[ {VOLUNTEERS.length}_ACTIVE_NODES ]</div>
       </div>
 
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '32px' }}>
@@ -1000,7 +1057,7 @@ const TeamPage = () => {
   return (
     <>
       <FontInjector />
-      <div className="noise-overlay" />
+      {/* <div className="noise-overlay" /> */}
       <div className="scanline-fx" />
       <div style={{ background: '#050505', minHeight: '100vh', overflowX: 'hidden' }}>
         <Navbar />
